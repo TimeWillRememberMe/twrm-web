@@ -1,37 +1,43 @@
-# Legacium
+# Time Will Remember Me
 
 *Where Lives Become Legacies.*
 
 **Discover. Preserve. Share.**
 
-Legacium is a project created by [The Axiom Continuum](https://theaxiomcontinuum.com/), founded December 9, 2026. Its purpose is human history, memory, preservation and generational continuity.
+Created by [The Axiom Continuum](https://theaxiomcontinuum.com/). Founded December 9, 2026, originally under the working name Legacium. The identity transition on December 10 preserves the same project, mission, emblem and history.
 
 > How can we ensure that what matters endures beyond us?
+
+The past shaped you. The present belongs to you. What will you leave for the future?
 
 ## Mission
 
 Empower individuals and families to discover, preserve and share their stories, relationships, memories and meaningful creations across generations while retaining ownership and control of their own legacy.
 
-## Direction
+## Three pathways
 
-- **Discover:** guided life-story writing, reflection and family-history exploration.
-- **Preserve:** organize people, relationships, stories, media, collections, timelines and traditions.
-- **Share:** make selected material available through portable archives, printable records and personalized publications.
+| Pathway | Purpose |
+|---|---|
+| My Story | The life I live — personal reflection, autobiography and memories. |
+| Our Story | The lives we share — family relationships, traditions and shared history. |
+| Their Story | The lives we remember — biographies, ancestors and remembrance. |
 
-These are development objectives, not currently available features. The intended approach is privacy-first and portable, with individual control over publication and AI assistance that does not invent personal history.
+These are approved conceptual directions, not released features.
 
-## Website
+## Website and development standing
 
-This public repository will contain the official Legacium website, branding assets and public-facing documentation. The primary domain is [legacium.org](https://legacium.org/); legacium.life is reserved as a secondary domain. Website deployment and redirect configuration are pending.
+This public repository contains the website foundation and branding assets. TimeWillRemember.me is the intended primary domain; the reservation has been reported confirmed by the registrar, but activation is pending verification. No public application or website deployment is authorized by this README. Preliminary brand research is complete with observations; professional name-use and trademark clearance remain outstanding.
 
-## Development standing
+The emerald-and-gold Tree of Life emblem represents ancestry, growth and continuity. Preserve the original and its documented derivatives in [assets/](assets/).
 
-Foundational setup · Founder Day #002 · December 10, 2026. Application development and preliminary brand-conflict research are separate workstreams; trademark clearance has not been established.
+## Privacy and portability
 
-Do not commit real family records, private journals, credentials, or personal media to this public repository. Public examples should use fictional or appropriately authorized material. No license to reuse personal archive content is implied by this README.
+The planned approach is privacy-first and portable, with deliberate sharing and optional AI assistance that does not invent personal history. No real family records, private journals, credentials or personal media belong in this public repository. Public examples must be fictional or appropriately authorized. No license to reuse personal archive content is implied.
 
 ## Contact
 
-[contact@legacium.org](mailto:contact@legacium.org)
+Temporary contact: [contact@legacium.org](mailto:contact@legacium.org). The replacement email is not yet configured or verified.
 
-Created by The Axiom Continuum.
+## Historical record
+
+The [original Legacium README](archive/README-legacium-2026-12-10.md) is preserved unchanged. Founding Day #002 — December 10, 2026.
