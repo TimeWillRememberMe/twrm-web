@@ -1,41 +1,25 @@
-# Legacium — Official Branding Assets
+# Time Will Remember Me — Official Branding Assets
 
-*Where Lives Become Legacies.*
+Discover. Preserve. Share.
 
-**Created by The Axiom Continuum.**  
-**Emblem approved:** December 10, 2026 — Founder Day #002.
+Created by The Axiom Continuum. Emblem approved December 10, 2026 — Founder Day #002.
 
 ## Symbolism
 
-| Element | Meaning |
-|---|---|
-| Tree of Life | Generational continuity |
-| Deep roots | Ancestry and origins |
-| Expanding branches | Future generations |
-| Gold | The value of human memory |
-| Emerald green | Life, growth and renewal |
-| Circular seal | Continuity and preservation |
+Tree of Life: generational continuity. Roots: ancestry. Branches: future generations. Gold: value of human memory. Emerald: life, growth and renewal. Circular seal: continuity and preservation.
 
-## Master and derivatives
+## Active asset names
 
-The Founder-approved original is preserved without modification. Its Git blob identifier matches the local original. The following derivative specifications describe the prepared asset package; repository presence of derivatives must be confirmed after upload.
+| Filename | Purpose | Git blob SHA |
+|---|---|---|
+| twrm-emblem-original.png | Immutable approved master | `5c97411a3dbd6848f8185112b89491f297b8fbb1` |
+| twrm-emblem-transparent.png | Exterior transparency; active header emblem | `bfaecf0ebe9eb095c76157e35b839dbfb22821bd` |
+| twrm-emblem.png | Optimized emblem derivative | `3856c5ec8ccd647bd9670ab7b04d764b61b78154` |
+| twrm-favicon.ico | Browser icon | `b99fffc9bbbac6933f5b986b185f332429e2e8e9` |
+| twrm-icon.png | Original profile/application icon derivative | `566f5c7b806be578d1ecbc29b42f11035f8411c6` |
 
-| File | Purpose | Dimensions | Bytes | SHA-256 |
-|---|---|---|---:|---|
-| legacium-emblem-original.png | Immutable master | 1254 × 1254 | 2504702 | `6c7457fce8542bdc6564deb816abd17f475305b932a0a6d66ea354bff6154369` |
-| legacium-emblem.png | Optimized website emblem | 1024 × 1024 | 346799 | `a1eeac70369e76a067daf4f3b2840e235970be34b28b20cdb7aabf5525275e91` |
-| legacium-emblem-transparent.png | Exterior transparency | 1254 × 1254 | 2544282 | `cea62c259bc5b62dff519c75d23c35262586552eb99a3b25f87d32d9716ce2cf` |
-| legacium-icon.png | Profile and application icon | 512 × 512 | 100937 | `4209641780596ab61feb97221ec8d943024ddd72a080d1308a0a07c383fefb4b` |
-| legacium-favicon.ico | Browser icon | 16, 32, 48, 64 px | 19876 | `123df2cb4981e66b850e1cf570f85247a2a6f3edaad7b11287cfc0d7f1f56d14` |
+The December 11 R4 header correction uses the existing exterior-transparent emblem, rather than the opaque profile icon. The transparent derivative retains the dark seal interior. No image bytes were modified or regenerated. TWRM names point to the identical existing Git blobs. The legacy filenames remain as compatibility copies for historical HTML and references; do not use them in new pages. The original master remains immutable. The previous [assets README](../archive/assets-README-legacium-2026-12-11.md) preserves historical specifications and fingerprints.
 
-The website and icon PNGs are resized, palette-optimized derivatives of the original. The transparent derivative uses an exterior rim mask that retains the dark interior of the seal; this supersedes the earlier threshold-based transparency draft. The favicon is a multiresolution derivative. None is a regenerated emblem. A dedicated hero image is deferred.
+The existing twrm-hero.webp and five twrm-card-*.webp illustrations remain unchanged. See the website Privacy Notice for the artistic imagery disclosure.
 
-## Preservation policy
-
-- Retain the exact original bytes and an independent backup.
-- Derive new sizes and formats from the master; never overwrite it.
-- Document changes, provenance and fingerprints.
-- Keep private family information out of public branding assets.
-- Brand-conflict research is pending; this document does not establish trademark clearance.
-
-[Repository overview](../README.md)
+No trademark clearance is implied. Keep private family information out of public assets.
